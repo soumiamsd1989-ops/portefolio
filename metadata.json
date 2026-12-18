@@ -1,0 +1,6 @@
+{
+  "name": "قوقعتي - تدريب سمعي ولغوي",
+  "description": "تطبيق تفاعلي متخصص للأطفال ذوي الزرع القوقعي لتطوير المهارات السمعية الأربع، اختبار أصوات لينج الستة، واكتساب النطق واللغة.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
